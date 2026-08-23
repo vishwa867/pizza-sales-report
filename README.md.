@@ -1,0 +1,19 @@
+# pizza-sales-report
+End-to-end Pizza Sales Analysis dashboard using SQL and Excel to analyze revenue, peak order hours, customer preferences, and menu performance metrics.
+An end-to-end data analysis project using *SQL* and *Excel* to evaluate sales performance, customer ordering patterns, and menu item trends.
+
+---
+
+### 📊 Key Metrics
+* *Total Revenue:* $69,793 |
+*  *Total Orders:* 1,845 |
+*   *Pizzas Sold:* 4,232
+* *Avg Order Value:* $38.00 |
+* *Avg Pizzas/Order:* 2.29
+
+---
+
+### 🔍 Key Insights
+* *Peak Ordering:* Orders peak on *Friday/Saturday* during lunch (*12–1 PM) and dinner (4–8 PM*).
+* *Top Category & Size:* *Classic* category drives the highest sales volume, while *Large* pizzas account for *46.42%* of total revenue.
+* *Best vs. Worst Sellers:* Pepperoni Pizza is the top seller (239 sold); Brie Carre Pizza ranks lowest in sales and revenue.
